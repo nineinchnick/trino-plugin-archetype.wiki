@@ -2,7 +2,7 @@ There are two major themes when working on connectors:
 1. “impedance mismatch” - mapping fields and data types both ways, for reading and for predicate pushdowns
 2. accessing the APIs - things like auth, deserializing, rate limits - sometimes there’ll be a java sdk available, in other cases some users might be familiar with using java http clients like okhttp or retrofit; worst case is we have to recommend something
 
-Unrefined:
+Unrefined (some already covered in https://trino.io/docs/current/develop.html):
 
 * basics: SPI overview, connectors (should mention InMemoryRecordSet), example http connector; maybe describe the relationship between the Trino query, splits, nodes, how the recordset must pick columns but can leave row filtering and ordering to the engine
 * testing: integration tests from the beginning - query runner for debugging, grab properties from env vars (mention the Config class this early?)
