@@ -1,3 +1,5 @@
+Should this be about connectors or plugins?
+
 There are two major themes when working on connectors:
 1. “impedance mismatch” - mapping fields and data types both ways, for reading and for predicate pushdowns
 2. accessing the APIs - things like auth, deserializing, rate limits - sometimes there’ll be a java sdk available, in other cases some users might be familiar with using java http clients like okhttp or retrofit; worst case is we have to recommend something
