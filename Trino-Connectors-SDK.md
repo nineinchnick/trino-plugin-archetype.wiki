@@ -1,4 +1,4 @@
-Should this be about connectors or plugins?
+Should this be only about connectors or any kind of plugins?
 
 There are two major themes when working on connectors:
 1. “impedance mismatch” - mapping fields and data types both ways, for reading and for predicate pushdowns
